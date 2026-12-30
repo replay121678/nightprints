@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c31">
+<title>Nightprints · 밤에 찍은 길</title>
+<script>
+  // This must work before any stylesheet, font or module arrives, and on old engines.
+  var notice=document.createElement('div');
+  notice.id='load';
+  notice.style.cssText='position:fixed;top:0;right:0;bottom:0;left:0;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem;box-sizing:border-box;text-align:center;background:#101c31;color:#ffefca;font:20px/1.5 serif';
+  var message=document.createElement('p'),retry=document.createElement('button');
+  message.setAttribute('role','status');
+  message.style.cssText='margin:0 auto;max-width:34em';
+  retry.style.cssText='margin:1em auto 0;padding:.5em 1em;border:0;border-radius:2px;background:#ffdf9b;color:#142039;font:inherit;cursor:pointer';
+  retry.onclick=function(){location.reload();};
+  notice.appendChild(message);notice.appendChild(retry);
+  function report(error) {
+    var m=/[?&]lang=([^&]+)/.exec(location.search),q='';
+    if(m)try{q=decodeURIComponent(m[1]);}catch(e){}
+    var ko=(q||navigator.language||navigator.userLanguage||'').indexOf('ko')===0;
+    notice.lang=ko?'ko':'en';
+    if(error==='browser') {
+      message.textContent=ko
+        ?'이 브라우저로는 「밤에 찍은 길」을 열 수 없다. 더 새로운 브라우저에서 열어 보자.'
+        :'This browser cannot run Nightprints. Please open it in a newer one.';
+      retry.hidden=true;retry.style.display='none';
+      (document.body||document.documentElement).appendChild(notice);
+      return;
+    }
+    message.textContent=!error?(ko?'마을을 그리고 있다…':'Loading Nightprints…'):
+      /WebGL/i.test(String(error))?(ko
+        ?'「밤에 찍은 길」은 담을 그리는 데 WebGL 2가 필요한데, 이 브라우저에서는 쓸 수 없다. 하드웨어 가속을 켜거나 다른 브라우저에서 열어 보자.'
+        :'Nightprints needs WebGL 2 to draw its walls, and this browser does not offer it. Turn on hardware acceleration or open the page in another browser.'):
+      (ko
+        ?'게임의 일부를 받지 못했다. 연결을 살펴보고 다시 열어 보자.'
+        :'A part of the game did not arrive. Check the connection and try again.');
+    retry.textContent=ko?'다시 열기':'Try again';
+    retry.hidden=!error;retry.style.display=error?'':'none';
+    (document.body||document.documentElement).appendChild(notice);
+  }
+  var local=location.protocol==='file:';
+  var maps=!!(window.HTMLScriptElement&&HTMLScriptElement.supports&&HTMLScriptElement.supports('importmap'));
+  var modern=typeof HTMLDialogElement==='function'&&typeof HTMLElement==='function'&&'inert' in HTMLElement.prototype;
+  var waiting=local||!maps||!modern?0:setTimeout(function(){report();},1200);
+  var stalled=local||!maps||!modern?0:setTimeout(function(){if(!notice.parentNode)report();retry.hidden=false;retry.style.display='';},15000);
+  report.clear=function(){clearTimeout(waiting);clearTimeout(stalled);if(notice.parentNode)notice.parentNode.removeChild(notice);};
+</script>
+<meta name="description" content="Turn the walls at dusk. Print the walks the town will take tomorrow. Eight evenings, then a sheet of your own.">
+<!-- What a link to the game shows. The address is where it stands: change it here when it moves. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nightprints">
+<meta property="og:description" content="Turn the walls at dusk. Print the walks the town will take tomorrow. Eight evenings, then a sheet of your own.">
+<meta property="og:url" content="https://replay121678.github.io/nightprints/">
+<meta property="og:image" content="https://replay121678.github.io/nightprints/cover.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="A town at night, seen from above. A red walk and a blue walk leave two shops and become one.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%23e8ebdf'/><path d='M16 3c-1 3.500-8.500 10.200-8.500 16.500a8.500 8.500 0 0 0 17 0C24.500 13.200 17 6.500 16 3Z' fill='%23218d8b'/><path d='M12 16h3.500v3.500H12zm4.500 0H20v3.500h-3.500zM12 20.500h3.500V24H12zm4.500 0H20V24h-3.500z' fill='%23e8ebdf'/></svg>">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.js",
+    "three/addons/": "./vendor/three/"
+  },
+  "scopes": {
+    "./src/quarter-board/stories.js": {
+      "./src/quarter-board/town.js": "./src/night-town/upright.js"
+    }
+  }
+}
+</script>
+<script>
+  function link(rel,href,attrs) {
+    var tag=document.createElement('link');
+    tag.rel=rel;tag.href=href;
+    if(attrs)for(var k in attrs)if(attrs.hasOwnProperty(k))tag[k]=attrs[k];
+    if(document.head.append)document.head.append(tag);
+    else document.head.appendChild(tag);
+    return tag;
+  }
+  var style=link('stylesheet','./src/night-town/night.css');
+  var styled=typeof Promise==='function'?new Promise(function(resolve){
+    style.onload=function(){resolve(true);};
+    style.onerror=function(){resolve(false);};
+  }):null;
+  link('preload','./src/quarter-board/map.css',{as:'style'});
+  var preloads=['src/night-town/main','src/night-town/kiln','vendor/three/three.module',
+    'vendor/three/three.core','vendor/three/loaders/GLTFLoader','vendor/three/utils/BufferGeometryUtils'];
+  for(var i=0;i<preloads.length;i++)link('modulepreload','./'+preloads[i]+'.js');
+</script>
+</head>
+<body>
+<script>
+  if(local)document.write('<p style="position:fixed;inset:0;display:grid;place-content:center;margin:0;padding:2rem;text-align:center;font-size:1.5rem;line-height:1.5">This game runs on a website, not from a folder.<br>Please open it with the link on its entry page.</p>');
+  else if(!maps||!modern)report('browser');
+</script>
+<p id="status" class="sr" role="status"></p>
+<main id="look"></main>
+<template id="night-type">
+  <button id="begin"><canvas aria-hidden="true"></canvas><span id="name"></span>
+    <span lang="en">You print the walks. They walk them tomorrow.</span>
+    <span lang="ko">오늘 밤 찍으면 내일 마을이 걷는다.</span>
+    <span id="start"></span>
+  </button>
+  <p id="free-line"><span lang="en">Tonight nobody ordered anything. Print what you like.</span>
+    <span lang="ko">오늘은 주문이 없다. 찍고 싶은 대로 찍어라.</span></p>
+</template>
+<script type="module">
+  if(!local&&modern)try {
+    if(!await styled)throw Error('Stylesheet unavailable');
+    await import('./src/night-town/main.js');
+    report.clear();
+  } catch(error) {
+    // Some engines shipped import maps before HTMLScriptElement.supports().
+    // Keep the browser notice if bare-specifier resolution fails as a TypeError.
+    if(maps||!(error instanceof TypeError)) {
+      console.error(error);
+      report(error);
+    }
+  } finally {
+    clearTimeout(waiting);
+    clearTimeout(stalled);
+  }
+</script>
+</body>
+</html>
