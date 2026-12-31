@@ -1,0 +1,63 @@
+game,call,started (UTC+9),endpoint,model,task ID,status,credits,used for
+Nightprints,1,2026-12-28T09:20:37+09:00,generation/image-to-image,seedream_v5,01093833-3908-4ad1-9485-721a08268686,success,5,the wall
+Nightprints,2,2026-12-28T09:21:19+09:00,generation/image-to-model,v3.5-20261108,ffc44a00-fb96-4d0d-b461-18840ddabc5d,success,40,the wall
+Nightprints,3,2026-12-28T09:23:05+09:00,models/convert,"GLTF, 1024 px",e1dbe466-952c-4ef7-99d3-95a7101ba0f8,success,10,the wall
+Nightprints,4,2026-12-29T01:09:37+09:00,generation/image-to-image,seedream_v5,acdd9cfa-4506-4d0a-b664-99b0232123c9,success,5,the bridge
+Nightprints,5,2026-12-29T01:09:39+09:00,generation/image-to-image,seedream_v5,18f0d3c4-4a36-4355-8263-156fb62bcb8f,success,5,the boat
+Nightprints,6,2026-12-29T01:10:58+09:00,generation/image-to-model,v3.5-20261108,499aaa76-0e25-4081-bbee-a0035a15c85f,success,40,the bridge
+Nightprints,7,2026-12-29T01:11:01+09:00,generation/image-to-model,v3.5-20261108,97578fc7-4b30-4f36-9059-3dad2472fba1,success,40,the boat
+Nightprints,8,2026-12-29T01:12:51+09:00,models/convert,"GLTF, 1024 px",be78bddb-387f-4d9b-a625-6e4ec7a425cd,success,10,the boat
+Nightprints,9,2026-12-29T01:12:51+09:00,models/convert,"GLTF, 1024 px",bdf14eef-8a0e-456f-abc5-4313616ea31c,success,10,the bridge
+Rain Type Foundry,10,2026-12-22T11:55:38+09:00,generation/image-to-image,seedream_v5,2d8e9453-c49e-44df-a1fc-209158e2b08d,success,5,earlier game: ceramic_curve
+Rain Type Foundry,11,2026-12-22T11:56:15+09:00,generation/image-to-image,seedream_v5,3e611d8d-0896-44fa-b68f-cb2933b5616f,success,5,earlier game: ceramic_curve_fixed
+Rain Type Foundry,12,2026-12-22T11:56:50+09:00,generation/image-to-image,seedream_v5,e7530e8e-6020-4370-b0c0-bf2dfc428483,success,5,earlier game: not used in the game
+Rain Type Foundry,13,2026-12-22T11:58:04+09:00,generation/image-to-image,seedream_v5,10fab1a7-d83a-4e51-a876-9c74a242ce54,success,5,earlier game: not used in the game
+Rain Type Foundry,14,2026-12-22T12:00:04+09:00,generation/image-to-model,v3.5-20261108,ac0a2f7d-d22a-43e8-b55c-fc11274d9bbd,success,40,earlier game: ceramic_curve
+Rain Type Foundry,15,2026-12-22T12:00:04+09:00,generation/image-to-model,v3.5-20261108,cfe5cc25-ff82-4f24-aeec-c9f0fbccd9f7,success,40,earlier game: ceramic_curve_fixed
+Rain Type Foundry,16,2026-12-22T12:03:05+09:00,models/convert,,63e66c03-e9e4-4a46-8cc0-a0b5eafe3d87,success,10,earlier game: ceramic_curve
+Rain Type Foundry,17,2026-12-22T12:03:05+09:00,models/convert,,d2c7820e-6b25-4227-8396-e8ec15bebc24,success,10,earlier game: ceramic_curve_fixed
+Rain Type Foundry,18,2026-12-22T12:09:46+09:00,generation/image-to-image,seedream_v5,1cd36ec4-0dbb-46cf-902d-a7d1b2e0922b,success,5,earlier game: ceramic_straight
+Rain Type Foundry,19,2026-12-22T12:11:18+09:00,generation/image-to-image,seedream_v5,464ed04e-719c-4492-a865-942b62d6643b,success,5,earlier game: ceramic_bridge
+Rain Type Foundry,20,2026-12-22T12:11:18+09:00,generation/image-to-image,seedream_v5,0e1e3c28-4588-4188-b229-8a8dd8968956,success,5,earlier game: ceramic_straight_fixed
+Rain Type Foundry,21,2026-12-22T12:11:29+09:00,generation/image-to-model,v3.5-20261108,f98f4da4-525f-4a42-9267-70ffeb7233a0,success,40,earlier game: ceramic_straight
+Rain Type Foundry,22,2026-12-22T12:11:57+09:00,generation/image-to-image,seedream_v5,c68cbd06-abab-44e7-a666-cf4a69cd2aa9,success,5,earlier game: ceramic_ramp
+Rain Type Foundry,23,2026-12-22T12:12:29+09:00,generation/image-to-image,seedream_v5,4fe9bb7a-0908-4fe3-add3-98827a1ee0ef,success,5,earlier game: ceramic_source
+Rain Type Foundry,24,2026-12-22T12:13:07+09:00,generation/image-to-image,seedream_v5,2709bba5-6ab7-4b68-b57a-2b49f461927d,success,5,earlier game: ink_basin_corner
+Rain Type Foundry,25,2026-12-22T12:13:32+09:00,models/convert,,873975c8-9727-4396-82f7-e8453b572336,success,10,earlier game: ceramic_straight
+Rain Type Foundry,26,2026-12-22T12:13:44+09:00,generation/image-to-image,seedream_v5,2a62925a-1771-48ec-a82d-c850b42d210a,success,5,earlier game: ink_basin_straight
+Rain Type Foundry,27,2026-12-22T12:14:09+09:00,generation/image-to-image,seedream_v5,578fbcbf-de4e-4fba-a816-259b25ac5082,success,5,earlier game: not used in the game
+Rain Type Foundry,28,2026-12-22T12:14:29+09:00,generation/image-to-model,v3.5-20261108,8f235f7d-0751-4d9d-9ddd-9030529b70a0,success,40,earlier game: ceramic_bridge
+Rain Type Foundry,29,2026-12-22T12:14:29+09:00,generation/image-to-model,v3.5-20261108,628d25b8-a8b1-495e-9c7d-3f8bc52a3f4c,success,40,earlier game: ceramic_ramp
+Rain Type Foundry,30,2026-12-22T12:14:29+09:00,generation/image-to-model,v3.5-20261108,f2f11d4a-2d91-43d6-a45d-ce414e112c49,success,40,earlier game: ceramic_source
+Rain Type Foundry,31,2026-12-22T12:14:29+09:00,generation/image-to-model,v3.5-20261108,69e94c5b-ab04-4e25-8c04-b48daa669b8c,success,40,earlier game: ceramic_straight_fixed
+Rain Type Foundry,32,2026-12-22T12:14:38+09:00,generation/image-to-image,seedream_v5,e9834be5-12b7-41de-aaa4-ecead7f11c02,success,5,earlier game: press_frame
+Rain Type Foundry,33,2026-12-22T12:16:09+09:00,generation/image-to-model,v3.5-20261108,31ceb8f4-ac29-4ae9-81ba-34b44e64a1be,success,40,earlier game: ink_basin_straight
+Rain Type Foundry,34,2026-12-22T12:16:09+09:00,generation/image-to-model,v3.5-20261108,3ecafef6-fb85-49c3-8b98-5d68d2937047,success,40,earlier game: press_frame
+Rain Type Foundry,35,2026-12-22T12:16:11+09:00,generation/image-to-image,seedream_v5,8ddf6248-8682-426e-b605-4a5bba82fb8e,success,5,earlier game: not used in the game
+Rain Type Foundry,36,2026-12-22T12:16:38+09:00,models/convert,,d535b9fd-0840-490d-b40d-dc0fc3a8ade2,success,10,earlier game: ceramic_source
+Rain Type Foundry,37,2026-12-22T12:16:47+09:00,models/convert,,41956746-10a8-43c3-81d0-1c2bf9ff0c82,success,10,earlier game: ceramic_straight_fixed
+Rain Type Foundry,38,2026-12-22T12:16:53+09:00,models/convert,,1a9315b3-9a2d-4a54-8ee8-e22223f6ab71,success,10,earlier game: ceramic_bridge
+Rain Type Foundry,39,2026-12-22T12:16:57+09:00,models/convert,,7cfb866e-5d83-4146-9374-0bbb50819bf3,success,10,earlier game: ceramic_ramp
+Rain Type Foundry,40,2026-12-22T12:17:38+09:00,generation/image-to-model,v3.5-20261108,91e6aac4-0046-4d6d-b4a3-d8929e20cdc1,success,40,earlier game: ink_basin_corner
+Rain Type Foundry,41,2026-12-22T12:18:12+09:00,models/convert,,67203e5b-0944-4242-841a-d6119b84a9bf,success,10,earlier game: ink_basin_straight
+Rain Type Foundry,42,2026-12-22T12:18:32+09:00,models/convert,,25a14b98-6223-4f19-811b-cb261917aae9,success,10,earlier game: press_frame
+Rain Type Foundry,43,2026-12-22T12:19:15+09:00,models/convert,,2a0b99e2-4a51-485d-b923-be0aa7c1e881,success,10,earlier game: ink_basin_corner
+Rain Type Foundry,44,2026-12-22T12:19:50+09:00,generation/image-to-model,v3.5-20261108,043f0610-14c9-4b43-940b-bf89f501c9a9,success,40,earlier game: not used in the game
+Rain Type Foundry,45,2026-12-22T12:21:38+09:00,models/convert,,18407c49-3a57-4fdb-8afe-0bd62b159357,success,10,earlier game: not used in the game
+Rain Type Foundry,46,2026-12-22T12:23:15+09:00,generation/image-to-image,seedream_v5,f146fca2-89ec-4d6b-8c16-b9d365935523,success,5,earlier game: not used in the game
+Rain Type Foundry,47,2026-12-22T12:24:13+09:00,generation/image-to-image,seedream_v5,879baf77-9092-4ded-bd07-0e37ea65539c,success,5,earlier game: not used in the game
+Rain Type Foundry,48,2026-12-22T12:24:13+09:00,generation/image-to-image,seedream_v5,405f30b8-7dc7-4428-b53e-1e5d9e441cff,success,5,earlier game: ink_basin_tee
+Rain Type Foundry,49,2026-12-22T12:26:06+09:00,generation/image-to-model,v3.5-20261108,9fabc575-8a55-4e6a-ae86-55365bd3d364,success,40,earlier game: ink_basin_tee
+Rain Type Foundry,50,2026-12-22T12:28:19+09:00,models/convert,,b018fb4b-aab5-4ffc-8860-ecdfc3c80d28,success,10,earlier game: ink_basin_tee
+Rain Type Foundry,51,2026-12-22T12:38:57+09:00,generation/image-to-image,seedream_v5,41917b8a-3539-48a7-ab05-75833d4ade6e,success,5,earlier game: desk_lamp
+Rain Type Foundry,52,2026-12-22T12:38:57+09:00,generation/image-to-image,seedream_v5,25944a57-5830-49e6-81b0-f32a9c1ceb86,success,5,earlier game: type_case
+Rain Type Foundry,53,2026-12-22T12:39:45+09:00,generation/image-to-image,seedream_v5,90185b1d-61c2-442a-b377-03a483412cb1,success,5,earlier game: hand_press
+Rain Type Foundry,54,2026-12-22T12:40:17+09:00,generation/image-to-image,seedream_v5,cb15536d-a5b7-4191-9dcd-5013fb746a10,success,5,earlier game: pigment_jars
+Rain Type Foundry,55,2026-12-22T12:41:31+09:00,generation/image-to-model,v3.5-20261108,a3590e38-38d0-47e7-9910-82abe8c80808,success,40,earlier game: desk_lamp
+Rain Type Foundry,56,2026-12-22T12:41:31+09:00,generation/image-to-model,v3.5-20261108,23b3f3bb-1c23-4cf6-a7c8-79d31750bd42,success,40,earlier game: hand_press
+Rain Type Foundry,57,2026-12-22T12:41:31+09:00,generation/image-to-model,v3.5-20261108,af847c91-fb38-46b2-93d3-b4992a366bfe,success,40,earlier game: type_case
+Rain Type Foundry,58,2026-12-22T12:41:42+09:00,generation/image-to-model,v3.5-20261108,5e1230ab-8c3c-44f5-9c10-048114aa7f50,success,40,earlier game: pigment_jars
+Rain Type Foundry,59,2026-12-22T12:43:09+09:00,models/convert,,24490d45-0a71-449e-ae0d-dc3a9185c222,success,10,earlier game: desk_lamp
+Rain Type Foundry,60,2026-12-22T12:43:48+09:00,models/convert,,737008f3-1d79-4a4a-9679-7cdfc93530e4,success,10,earlier game: hand_press
+Rain Type Foundry,61,2026-12-22T12:43:48+09:00,models/convert,,fcc5a761-c974-4795-9123-bd3a2eb2051b,success,10,earlier game: pigment_jars
+Rain Type Foundry,62,2026-12-22T12:43:48+09:00,models/convert,,9ea00ad8-61d9-41fe-b042-4b64c7e74af1,success,10,earlier game: type_case
