@@ -12,7 +12,7 @@ Chapter Zero is finished: eight evenings, ten walls, one bridge, one boat. This 
 
 ## The steps, in order
 
-**1. Watch ten people play for the first time.** This comes first because it has not been done. Three AI models have looked at the first two evenings, and what confused them has been repaired, but no first-time player has been timed. Ten people play without help. Before anything is added, I repair the parts where they got stuck.
+**1. Watch ten people play for the first time.** This comes first because it has not been done: no first-time player has been timed yet. Ten people play without help. Before anything is added, I repair the parts where they got stuck.
 
 **2. An evening of your own.** You set the walls, choose a wish and write the slip. The game says at once whether your evening has an answer and how many turns it takes, and an evening without one cannot be sent. An evening is small enough to fit into its own link, so sending one needs no account. The step is done when ten people who do not write code have each sent an evening that a friend could solve.
 
