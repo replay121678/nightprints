@@ -34,12 +34,10 @@ Then open `http://localhost:8000`. The tests need Node.js: `node --test src/puzz
 | `src/puzzle/lanes.js` | Which way a walk goes, and whether the wish is kept |
 | `src/night-town/` | The town you see: the paper, the roads, the walls and the buttons |
 | `src/audio/night-*.js` | Every sound, worked out in the browser. There are no audio files. |
-| `assets/glb/` | The wall, the bridge and the boat, made with Tripo |
+| `assets/glb/` | The wall, the bridge and the boat |
 
-## Made with
+## Credits
 
-- **3D models and their reference pictures:** Tripo
+- This content was made with AI.
 - **Library:** Three.js 0.188.0, MIT License (`vendor/three/LICENSE`)
 - **Typefaces:** IM Fell Great Primer and Song Myung, SIL Open Font License (`fonts/`)
-
-This content was made with AI.
