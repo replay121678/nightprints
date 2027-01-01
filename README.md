@@ -39,6 +39,7 @@ Then open `http://localhost:8000`. The tests need Node.js: `node --test src/puzz
 ## Made with
 
 - **3D models and their reference pictures:** Tripo
-- **Code:** written with AI models: GPT-6.3 Astra in Codex, Gemini 4 Neon and Claude Opus 5.6
 - **Library:** Three.js 0.188.0, MIT License (`vendor/three/LICENSE`)
 - **Typefaces:** IM Fell Great Primer and Song Myung, SIL Open Font License (`fonts/`)
+
+This content was made with AI.
